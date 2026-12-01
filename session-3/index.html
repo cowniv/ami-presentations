@@ -144,7 +144,7 @@ body{margin:0}
 <div class="li"><span class="num">3</span><div><b>MCP · Vercel:</b> "is the dashboard up?" from chat</div></div>
 <div class="li"><span class="num">4</span><div><b>MCP · GitHub:</b> what shipped, what's next</div></div>
 <div class="li"><span class="num">5</span><div><b>Cron:</b> daily 9:00 report, <span class="mono">ami-daily-report</span></div></div></div>
-<div class="gl" style="left:1220px;top:330px;width:604px;height:250px;font:400 20px/1.6 'DM Mono',monospace">$ hermes mcp list<br>vercel&nbsp;&nbsp;&nbsp;✓ enabled<br>supabase&nbsp;(sign-in pending)<br>github&nbsp;&nbsp;&nbsp;(token pending)<br><br>$ hermes cron list<br>ami-daily-report · 0 9 * * *</div>
+<div class="gl" style="left:1220px;top:330px;width:604px;height:250px;font:400 20px/1.6 'DM Mono',monospace">$ hermes mcp list<br>supabase&nbsp;&nbsp;✓ 18 tools<br>github&nbsp;&nbsp;&nbsp;&nbsp;✓ connected<br>vercel&nbsp;&nbsp;&nbsp;&nbsp;✓ signed in<br><br>$ hermes cron list<br>ami-daily-report · 0 9 * * *</div>
 <div class="mas" data-pose="point"></div><div class="bar"><b>1</b>Skill<b>2</b>MCP tools<b>3</b>Cron report</div></section>
 
 <section class="slide light"><div class="ht"></div><div class="grain"></div>
@@ -163,9 +163,9 @@ body{margin:0}
 <div class="top">AMI · SESSION 3</div><div class="pill">4 / 5 · CHAT FROM ANYWHERE</div>
 <h1>Our Hermes agent, <em>answering through Telegram</em></h1>
 <div style="position:absolute;left:96px;top:330px;width:1000px">
-<div class="li"><span class="num">1</span><div>"Is the Ami dashboard deployed and healthy?" → Vercel MCP</div></div>
-<div class="li"><span class="num">2</span><div>"How many agent executions ran in the last 24h?" → Supabase MCP</div></div>
-<div class="li"><span class="num">3</span><div>"What did we ship this week?" → GitHub MCP</div></div>
+<div class="li"><span class="num">1</span><div>"Is the Ami dashboard deployed?" → Vercel MCP (team access being set)</div></div>
+<div class="li"><span class="num">2</span><div>"How many executions in 24h?" → Supabase MCP: <b>9</b> (1 succeeded, 1 waiting approval)</div></div>
+<div class="li"><span class="num">3</span><div>"What did we ship?" → GitHub MCP: widget command bar and cursor guidance today</div></div>
 <div class="li"><span class="num">4</span><div>Asks before acting: anything that writes or deploys is held for a yes</div></div></div>
 <div class="card" style="left:1260px;top:340px;width:564px"><b style="font-size:34px">Live demo</b><div class="ux">Private bot, locked to the team's Telegram account.<br><span class="mono">hermes gateway status</span> shown on screen.</div></div>
 <div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Ask in Telegram<b>2</b>Live data answers<b>3</b>Asks before acting</div></section>
@@ -174,7 +174,7 @@ body{margin:0}
 <div class="top">AMI · SESSION 3</div><div class="pill">5 / 5 · READY FOR SESSION 4</div>
 <h1>What we'll finish for the <em>final presentation</em></h1>
 <div style="position:absolute;left:96px;top:330px;width:1500px">
-<div class="li"><span class="num">1</span><div>All three MCPs connected and tested (<span class="mono">hermes mcp list</span>)</div></div>
+<div class="li"><span class="num">1</span><div>Vercel team access, so the deploy question answers live</div></div>
 <div class="li"><span class="num">2</span><div>Telegram bot live with the three live-data questions</div></div>
 <div class="li"><span class="num">3</span><div>Invoice hand-off demonstrated end to end on Ledgerly, with the execution trail</div></div>
 <div class="li"><span class="num">4</span><div>Evals added for approvals and handed-back actions</div></div></div>
