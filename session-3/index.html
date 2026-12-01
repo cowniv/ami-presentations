@@ -135,44 +135,67 @@ body{margin:0}
 </head><body><div class="fit"><div class="deck" id="deck">
 <section class="slide light"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3 · INCLUSIVE AI EDUCATION</div><div class="pill">1 / 5 · THE PROBLEM</div>
-<h1>Government and school sites are moving online. <em>Many people can't follow.</em></h1>
-<div class="lead" style="top:420px;width:1100px;font-size:34px">RA 12254 pushes agencies and LGUs to digitize, but first-time users get lost in forms, jargon and "where do I click?". Ami is an AI helper that lives on the organisation's own site: it answers from published knowledge, points at the right button, and hands every consequential click back to the person.</div>
-<div class="card" style="left:96px;top:760px;width:560px"><b style="font-size:40px">Who it's for</b><div class="ux">Learners and parents first; barangay, school and training sites</div></div>
-<div class="card" style="left:700px;top:760px;width:560px"><b style="font-size:40px">What's broken</b><div class="ux">Static FAQs, long PDFs, phone queues</div></div>
-<div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Point at it<b>2</b>Say it plainly<b>3</b>Hand it back</div></section>
+<h1>In a hands-on lab, the learner who is stuck <em>stays quiet.</em></h1>
+<div class="lead" style="top:420px;width:1050px;font-size:34px">Labs move fast. A step breaks, kids and first-timers don't have the words to ask, and they feel too shy to raise a hand. The mentor can't reach everyone, so that learner quietly falls behind.</div>
+<div class="card" style="left:96px;top:760px;width:520px"><b style="font-size:38px">Who feels it</b><div class="ux">DEVCON Kids learners like Migs, 12, and students just starting out</div></div>
+<div class="card" style="left:650px;top:760px;width:520px"><b style="font-size:38px">What goes wrong</b><div class="ux">A step breaks, nobody notices, and the learner falls behind</div></div>
+<div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Notice<b>2</b>Ask quietly<b>3</b>Get unstuck</div></section>
 
 <section class="slide dark"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">2 / 5 · THE AGENT</div>
-<h1>Our solution, as an agent on <em>Hermes</em></h1>
-<div style="position:absolute;left:96px;top:330px;width:1000px">
-<div class="li"><span class="num">1</span><div><b>Skill:</b> <span class="mono">ami-ops</span> (in the repo) — status script, health check, live-data questions, human-gate rules</div></div>
-<div class="li"><span class="num">2</span><div><b>MCP · Supabase:</b> read-only view of executions, approvals and usage</div></div>
-<div class="li"><span class="num">3</span><div><b>Health check:</b> "is the dashboard up?" via a plain HTTP check, no login</div></div>
-<div class="li"><span class="num">4</span><div><b>MCP · GitHub:</b> what shipped, what's next</div></div>
-<div class="li"><span class="num">5</span><div><b>Cron:</b> daily 9:00 report, <span class="mono">ami-daily-report</span></div></div></div>
-<div class="gl" style="left:1220px;top:330px;width:604px;height:250px;font:400 20px/1.6 'DM Mono',monospace">$ hermes mcp list<br>supabase&nbsp;&nbsp;✓ 18 tools<br>github&nbsp;&nbsp;&nbsp;&nbsp;✓ connected<br>health&nbsp;&nbsp;&nbsp;&nbsp;✓ dashboard 200<br><br>$ hermes cron list<br>ami-daily-report · 0 9 * * *</div>
-<div class="mas" data-pose="point"></div><div class="bar"><b>1</b>Skill<b>2</b>MCP tools<b>3</b>Cron report</div></section>
+<h1>Our solution, as an <em>agent</em></h1>
+<div class="gl" style="left:96px;top:300px;width:850px;height:430px"><div class="mono" style="font-size:15px;letter-spacing:.14em;color:#FFD93D">WHAT A MENTOR BUILDS IN AMI</div>
+<div style="margin-top:22px">
+<div class="li"><span class="num">1</span><div><b>Instructions:</b> the lab steps, the language (Taglish) and the reading level</div></div>
+<div class="li"><span class="num">2</span><div><b>Knowledge base:</b> the lab guide and docs, so answers come from the mentor's own material</div></div>
+<div class="li"><span class="num">3</span><div><b>Attach to any web page:</b> one script tag, or a QR link for the lab</div></div></div></div>
+<div class="gl" style="left:974px;top:300px;width:850px;height:430px"><div class="mono" style="font-size:15px;letter-spacing:.14em;color:#FFD93D">HOW HERMES RUNS IT FOR OUR TEAM</div>
+<div style="margin-top:22px">
+<div class="li"><span class="num">1</span><div><b>Skill:</b> <span class="mono">ami-ops</span>, our playbook for status and safe behaviour</div></div>
+<div class="li"><span class="num">2</span><div><b>MCP tools:</b> Supabase for live learner activity, GitHub for the lab content</div></div>
+<div class="li"><span class="num">3</span><div><b>Schedule:</b> a daily 9:00 report, so nobody has to ask</div></div></div></div>
+<div class="bar"><b>1</b>Instructions<b>2</b>Knowledge<b>3</b>Attach to the lab page</div></section>
 
 <section class="slide light"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">3 / 5 · AGENTIC PAYMENTS</div>
-<h1>One step where value moves, <em>a person approves it</em></h1>
-<div class="lead" style="top:300px;width:1080px;font-size:30px">Use case: sending an invoice in the Ledgerly demo SaaS, where Ami is installed. Hermes prepares it, a person approves it.</div>
+<h1>One step where value moves, <em>a parent approves it</em></h1>
+<div class="lead" style="top:300px;width:1080px;font-size:30px">Use case: paying the fee for a DEVCON Kids workshop slot. Kids never handle money, so the agent prepares it and a parent decides.</div>
 <div style="position:absolute;left:96px;top:450px;width:1020px">
-<div class="li"><span class="num">1</span><div><b>Ami prepares:</b> drafts customer, amount and due date from the request</div></div>
-<div class="li"><span class="num">2</span><div><b>Ami checks:</b> amount above zero, customer exists, no duplicate number, under the limit set</div></div>
-<div class="li"><span class="num">3</span><div><b>Human gate:</b> <b>Send invoice</b> is a critical control. Ami points at it; only the person presses it</div></div>
-<div class="li"><span class="num">4</span><div><b>Trail:</b> every step, approval and citation is logged as an execution in the dashboard</div></div></div>
-<div class="shot" style="left:1180px;top:270px;width:640px"><img src="img/ledgerly-invoice.jpg" alt="Ledgerly new invoice form"><div class="ring" style="left:154px;top:238px;width:104px;height:34px"></div></div><div class="cap2" style="left:1180px;top:690px">LEDGERLY · PERSON PRESSES SEND</div><div class="lead" style="left:96px;top:830px;width:1000px;font-size:24px">Limits: signed-in visitor only · one invoice · within the set limit · never handles cards, passwords or one-time codes</div><div class="mas" data-pose="point"></div><div class="bar"><b>1</b>Prepare<b>2</b>Check<b>3</b>Person approves</div></section>
+<div class="li"><span class="num">1</span><div><b>Ami prepares:</b> finds the workshop and fills in the registration details</div></div>
+<div class="li"><span class="num">2</span><div><b>Ami checks:</b> the fee matches the published one, the payee is on the allow-list, and it isn't a duplicate</div></div>
+<div class="li"><span class="num">3</span><div><b>Human gate:</b> Pay is a critical control. Ami points at it and only the parent presses it</div></div>
+<div class="li"><span class="num">4</span><div><b>Trail:</b> every step and approval is logged as an execution</div></div></div>
+<div class="card" style="left:1190px;top:280px;width:630px"><div class="mono" style="font-size:13px;letter-spacing:.14em;color:#FF4FA0">PARENT APPROVAL NEEDED</div>
+<div style="font:400 34px 'Caprasimo',serif;margin:8px 0 14px">Workshop slot for your child</div>
+<div class="ux" style="font-size:20px;line-height:1.7">✓ Fee matches the published fee<br>✓ Payee is on the allow-list<br>✓ Not a duplicate</div>
+<div style="display:flex;gap:12px;margin-top:20px"><span class="chip" style="border:2px solid #101A4A;font-size:18px">Decline</span><span class="chip" style="background:#FF4FA0;color:#fff;font-size:18px">Approve and pay →</span></div></div>
+<div class="cap2" style="left:1190px;top:700px">DESIGN · NOT BUILT YET</div>
+<div class="bar"><b>1</b>Prepare<b>2</b>Check<b>3</b>Parent approves</div></section>
 
 <section class="slide mid"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">4 / 5 · CHAT FROM ANYWHERE</div>
 <h1>Our agent, <em>answering in Telegram</em></h1>
-<div style="position:absolute;left:96px;top:300px;width:880px"><div class="li"><span class="num">1</span><div>A team group chat with the bot: <b>Ami Agent – Team 5</b>, five members</div></div><div class="li"><span class="num">2</span><div>Teammates tag the bot with real questions: latest commit on Ami, is Vercel healthy</div></div><div class="li"><span class="num">3</span><div><span class="mono">ami-github-watch</span> posts each new commit to the group on its own, with the link</div></div><div class="li"><span class="num">4</span><div>Only people on the allowlist get answers. Anything that writes or deploys is held for a yes</div></div></div><div class="shot" style="left:1020px;top:290px;width:400px"><img src="img/tg-1.jpg" alt="Telegram group chat with the Ami agent"></div><div class="shot" style="left:1444px;top:290px;width:400px"><img src="img/tg-2.jpg" alt="Telegram group chat: commit watch and a Vercel question"></div><div class="cap2" style="left:1020px;top:760px">LIVE IN THE TEAM TELEGRAM GROUP</div><div class="bar"><b>1</b>Ask in Telegram<b>2</b>Live data answers<b>3</b>Asks before acting</div></section>
+<div style="position:absolute;left:96px;top:300px;width:880px">
+<div class="li"><span class="num">1</span><div><b>Today:</b> the team asks the bot in our group chat, <b>Ami Agent – Team 5</b></div></div>
+<div class="li"><span class="num">2</span><div>A scheduled job, <span class="mono">ami-github-watch</span>, posts each new commit to the group on its own</div></div>
+<div class="li"><span class="num">3</span><div><b>Next:</b> a mentor asks "who's stuck right now?" and gets the answer from live learner data</div></div>
+<div class="li"><span class="num">4</span><div>Only people on the allowlist get answers. Anything that writes or deploys waits for a yes</div></div></div>
+<div class="shot" style="left:1020px;top:290px;width:400px"><img src="img/tg-1.jpg" alt="Telegram group chat with the Ami agent"></div>
+<div class="shot" style="left:1444px;top:290px;width:400px"><img src="img/tg-2.jpg" alt="Telegram group chat: commit watch and a Vercel question"></div>
+<div class="cap2" style="left:1020px;top:760px">LIVE IN THE TEAM TELEGRAM GROUP</div>
+<div class="bar"><b>1</b>Ask<b>2</b>Answer<b>3</b>Ask first</div></section>
 
 <section class="slide dark"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">5 / 5 · READY FOR SESSION 4</div>
 <h1>What we'll finish for the <em>final presentation</em></h1>
-<div style="position:absolute;left:96px;top:330px;width:900px"><div class="li"><span class="num">1</span><div>Vercel MCP once the team grants read-only access</div></div><div class="li"><span class="num">2</span><div>The bot answers all three live questions in the group, including the Vercel one</div></div><div class="li"><span class="num">3</span><div>Invoice hand-off shown end to end on Ledgerly, with the execution trail</div></div><div class="li"><span class="num">4</span><div>Evals added for approvals and handed-back actions</div></div></div><div class="shot" style="left:1100px;top:260px;width:720px"><img src="img/dashboard-live.jpg" alt="Ami dashboard: assistant configured"></div><div class="cap2" style="left:1100px;top:680px;color:#fff">TODAY · THE AMI DASHBOARD, LIVE</div><div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Connect<b>2</b>Demo<b>3</b>Evals</div></section>
+<div style="position:absolute;left:96px;top:330px;width:900px">
+<div class="li"><span class="num">1</span><div>Voice and a Taglish quality pass, so Ami works in a noisy lab room</div></div>
+<div class="li"><span class="num">2</span><div>Kids mode and a child-safety review with DEVCON before any kids pilot</div></div>
+<div class="li"><span class="num">3</span><div>The pointer on real lab screens (the assistant cursor is already shipping)</div></div>
+<div class="li"><span class="num">4</span><div>Hermes side: the "who's stuck" question, Vercel read-only, and evals for approvals</div></div></div>
+<div class="shot" style="left:1100px;top:260px;width:720px"><img src="img/dashboard-live.jpg" alt="Ami dashboard: assistant configured"></div>
+<div class="cap2" style="left:1100px;top:680px;color:#fff">TODAY · THE AMI DASHBOARD, LIVE</div>
+<div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Voice<b>2</b>Kids mode<b>3</b>Pilot</div></section>
 
 </div></div><div class="nav"><button class="nb prev" aria-label="Previous slide">← Back</button><div class="dots" role="tablist"></div><span class="cnt">1 / 5</span><button class="nb next" aria-label="Next slide">Next →</button></div>
 <script>
