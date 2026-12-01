@@ -85,6 +85,12 @@ h1 em{font-style:normal;color:var(--pink)}.dark h1 em{color:var(--sun)}.mid h1 e
 .ring{position:absolute;border:4px solid #FF4FA0;border-radius:14px}.ring2{position:absolute;border:2px solid rgba(255,79,160,.4);border-radius:20px;animation:pl 1.8s ease-out infinite}
 @keyframes pl{0%{transform:scale(.95);opacity:.9}100%{transform:scale(1.1);opacity:0}}.deck h1{font-family:'Caprasimo',Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.06;font-size:78px;max-width:1700px}
 .mas svg{width:270px;height:auto}
+.shot{position:absolute;border-radius:18px;overflow:hidden;background:#fff;border:1px solid rgba(16,26,74,.18);box-shadow:0 2px 4px rgba(16,26,74,.08),0 28px 56px rgba(16,26,74,.28)}
+.shot img{display:block;width:100%}
+.ring{position:absolute;border:4px solid #FF4FA0;border-radius:12px;box-shadow:0 0 0 6px rgba(255,79,160,.25);animation:ringp 1.8s ease-in-out infinite}
+@keyframes ringp{50%{box-shadow:0 0 0 14px rgba(255,79,160,.08)}}
+.cap2{position:absolute;font:400 15px 'DM Mono',monospace;letter-spacing:.1em;opacity:.8}
+.st .ring{animation:none!important}
 .st .slide,.st .slide *{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce){.ring2{animation:none}}
 .note{display:none;position:fixed;left:0;right:0;bottom:0;background:#101A4A;color:#fff;padding:18px 40px;font-size:20px;line-height:1.45;z-index:9}
@@ -151,34 +157,22 @@ body{margin:0}
 <div class="top">AMI · SESSION 3</div><div class="pill">3 / 5 · AGENTIC PAYMENTS</div>
 <h1>One step where value moves, <em>a person approves it</em></h1>
 <div class="lead" style="top:300px;width:1080px;font-size:30px">Use case: sending an invoice in the Ledgerly demo SaaS, where Ami is installed. Hermes prepares it, a person approves it.</div>
-<div style="position:absolute;left:96px;top:450px;width:1100px">
+<div style="position:absolute;left:96px;top:450px;width:1020px">
 <div class="li"><span class="num">1</span><div><b>Ami prepares:</b> drafts customer, amount and due date from the request</div></div>
 <div class="li"><span class="num">2</span><div><b>Ami checks:</b> amount above zero, customer exists, no duplicate number, under the limit set</div></div>
 <div class="li"><span class="num">3</span><div><b>Human gate:</b> <b>Send invoice</b> is a critical control. Ami points at it; only the person presses it</div></div>
 <div class="li"><span class="num">4</span><div><b>Trail:</b> every step, approval and citation is logged as an execution in the dashboard</div></div></div>
-<div class="card" style="left:1260px;top:400px;width:564px"><b style="font-size:34px">Limits</b><div class="ux">Identity: signed-in visitor only<br>Limit: one invoice, amount within the set limit<br>Never handles cards, passwords or OTPs<br>Manual path: send it manually from the invoice page</div></div>
-<div class="mas" data-pose="point"></div><div class="bar"><b>1</b>Prepare<b>2</b>Check<b>3</b>Person approves</div></section>
+<div class="shot" style="left:1180px;top:270px;width:640px"><img src="img/ledgerly-invoice.jpg" alt="Ledgerly new invoice form"><div class="ring" style="left:154px;top:238px;width:104px;height:34px"></div></div><div class="cap2" style="left:1180px;top:690px">LEDGERLY · PERSON PRESSES SEND</div><div class="lead" style="left:96px;top:830px;width:1000px;font-size:24px">Limits: signed-in visitor only · one invoice · within the set limit · never handles cards, passwords or one-time codes</div><div class="mas" data-pose="point"></div><div class="bar"><b>1</b>Prepare<b>2</b>Check<b>3</b>Person approves</div></section>
 
 <section class="slide mid"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">4 / 5 · CHAT FROM ANYWHERE</div>
-<h1>Our Hermes agent, <em>answering through Telegram</em></h1>
-<div style="position:absolute;left:96px;top:330px;width:1000px">
-<div class="li"><span class="num">1</span><div>"Is the Ami dashboard up?" → HTTP check: <b>200</b> in 0.6s, widget script 200</div></div>
-<div class="li"><span class="num">2</span><div>"How many executions in 24h?" → Supabase MCP: <b>9</b> (1 succeeded, 1 waiting approval)</div></div>
-<div class="li"><span class="num">3</span><div>"What did we ship?" → GitHub MCP: widget command bar and cursor guidance today</div></div>
-<div class="li"><span class="num">4</span><div>Asks before acting: anything that writes or deploys is held for a yes</div></div></div>
-<div class="card" style="left:1260px;top:340px;width:564px"><b style="font-size:34px">Live demo</b><div class="ux">Private bot, locked to the team's Telegram account.<br><span class="mono">hermes gateway status</span> shown on screen.</div></div>
-<div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Ask in Telegram<b>2</b>Live data answers<b>3</b>Asks before acting</div></section>
+<h1>Our agent, <em>answering in Telegram</em></h1>
+<div style="position:absolute;left:96px;top:300px;width:880px"><div class="li"><span class="num">1</span><div>A team group chat with the bot: <b>Ami Agent – Team 5</b>, five members</div></div><div class="li"><span class="num">2</span><div>Teammates tag the bot with real questions: latest commit on Ami, is Vercel healthy</div></div><div class="li"><span class="num">3</span><div><span class="mono">ami-github-watch</span> posts each new commit to the group on its own, with the link</div></div><div class="li"><span class="num">4</span><div>Only people on the allowlist get answers. Anything that writes or deploys is held for a yes</div></div></div><div class="shot" style="left:1020px;top:290px;width:400px"><img src="img/tg-1.jpg" alt="Telegram group chat with the Ami agent"></div><div class="shot" style="left:1444px;top:290px;width:400px"><img src="img/tg-2.jpg" alt="Telegram group chat: commit watch and a Vercel question"></div><div class="cap2" style="left:1020px;top:760px">LIVE IN THE TEAM TELEGRAM GROUP</div><div class="bar"><b>1</b>Ask in Telegram<b>2</b>Live data answers<b>3</b>Asks before acting</div></section>
 
 <section class="slide dark"><div class="ht"></div><div class="grain"></div>
 <div class="top">AMI · SESSION 3</div><div class="pill">5 / 5 · READY FOR SESSION 4</div>
 <h1>What we'll finish for the <em>final presentation</em></h1>
-<div style="position:absolute;left:96px;top:330px;width:1500px">
-<div class="li"><span class="num">1</span><div>Telegram bot live, answering the same questions</div></div>
-<div class="li"><span class="num">2</span><div>Vercel MCP once the team grants read-only access</div></div>
-<div class="li"><span class="num">3</span><div>Invoice hand-off demonstrated end to end on Ledgerly, with the execution trail</div></div>
-<div class="li"><span class="num">4</span><div>Evals added for approvals and handed-back actions</div></div></div>
-<div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Connect<b>2</b>Demo<b>3</b>Evals</div></section>
+<div style="position:absolute;left:96px;top:330px;width:900px"><div class="li"><span class="num">1</span><div>Vercel MCP once the team grants read-only access</div></div><div class="li"><span class="num">2</span><div>The bot answers all three live questions in the group, including the Vercel one</div></div><div class="li"><span class="num">3</span><div>Invoice hand-off shown end to end on Ledgerly, with the execution trail</div></div><div class="li"><span class="num">4</span><div>Evals added for approvals and handed-back actions</div></div></div><div class="shot" style="left:1100px;top:260px;width:720px"><img src="img/dashboard-live.jpg" alt="Ami dashboard: assistant configured"></div><div class="cap2" style="left:1100px;top:680px;color:#fff">TODAY · THE AMI DASHBOARD, LIVE</div><div class="mas" data-pose="wave"></div><div class="bar"><b>1</b>Connect<b>2</b>Demo<b>3</b>Evals</div></section>
 
 </div></div><div class="nav"><button class="nb prev" aria-label="Previous slide">← Back</button><div class="dots" role="tablist"></div><span class="cnt">1 / 5</span><button class="nb next" aria-label="Next slide">Next →</button></div>
 <script>
